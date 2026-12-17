@@ -1,0 +1,5 @@
+mcp==1.28.1
+pydantic==2.13.4
+python-dotenv==1.2.2
+emails==1.1.2
+uvicorn==0.50.2
