@@ -1,12 +1,15 @@
 from mcp.server.fastmcp import FastMCP
+from mcp.server.fastmcp.server import Settings
 from typing import List, Dict, Optional
-from HRMS import *
+from hrms import *
 from utils import seed_services
 from emails import EmailSender
 import os
 from dotenv import load_dotenv
 load_dotenv()
 from datetime import datetime, timedelta
+
+Settings.model_rebuild()
 
 email_sender = EmailSender(
         smtp_server="smtp.gmail.com",

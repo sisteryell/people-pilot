@@ -77,4 +77,4 @@ if __name__ == "__main__":
     email_sender.send_email(
         subject="Test Email",
         body="This is a test email.",
-        to_emails="sonali@atliq.com")
+        to_emails="sisteryell@peoplepilot.com")
